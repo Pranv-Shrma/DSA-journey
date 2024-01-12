@@ -1,0 +1,40 @@
+# block level comment 
+
+
+# numeric data
+foo : 12345
+barr : 0x12d4
+
+# null data
+foo : ~   # tilde
+vbar : null
+
+# boolean data
+fo : True
+bar : False
+light : On
+TV : Off
+
+# array data
+
+## single line
+items : [1,2,3]
+names : ["one", "two", "three"]
+
+# multi line
+items: 
+ - 1
+ - 2
+ - 3
+names:
+  -"one"
+  -"two"
+  -"three"
+
+# Dictionary data 
+
+foo : {key1: huey, key2: lol, key3: bhen}
+
+
+
+
